@@ -1,0 +1,8 @@
+[package]
+name = "playbook-sqlcipher-static"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+libsqlite3-sys = { version = "=0.40.0", features = ["bundled-sqlcipher-vendored-openssl"] }
