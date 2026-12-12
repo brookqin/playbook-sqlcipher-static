@@ -10,7 +10,13 @@ import tarfile
 import tempfile
 
 target = sys.argv[1]
-if target not in {"aarch64-apple-darwin", "aarch64-pc-windows-msvc", "x86_64-pc-windows-msvc"}:
+if target not in {
+    "aarch64-apple-darwin",
+    "aarch64-pc-windows-msvc",
+    "x86_64-pc-windows-msvc",
+    "aarch64-unknown-linux-gnu",
+    "x86_64-unknown-linux-gnu",
+}:
     raise SystemExit(f"Unsupported target: {target}")
 
 cargo = ["cargo", f"+1.100.0-{target}"]
